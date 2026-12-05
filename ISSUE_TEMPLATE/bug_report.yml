@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in a repository does not work as documented.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste API keys, tokens or customer data.** Redact them before submitting.
+
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Repository, file or URL.
+      placeholder: oairoute-examples/python/stream.py
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include the exact error message and the HTTP status code.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest command or snippet that shows the problem.
+      placeholder: |
+        1. export OAIROUTE_API_KEY=...
+        2. python python/stream.py
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Model ID
+      description: The model string used in the request, if relevant.
+      placeholder: claude-opus-5
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, language/runtime version, SDK version.
+      placeholder: Windows 11, Python 3.12, openai 1.99.0

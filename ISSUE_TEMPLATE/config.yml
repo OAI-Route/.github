@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing or API keys
+    url: https://api.oairoute.com
+    about: Use the console for account, balance and key management.
+  - name: Documentation
+    url: https://docs.oairoute.com
+    about: Setup guides, API reference and troubleshooting.
+  - name: Security report
+    url: https://github.com/OAI-Route/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately by email.
